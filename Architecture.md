@@ -1,5 +1,3 @@
-# 🏗️ Architecture
-
 SKINDX has three main components:
 
 - **Frontend (Streamlit)** → Web UI for uploading skin images and showing results.  

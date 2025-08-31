@@ -1,27 +1,19 @@
 We welcome contributions to SKINDX! Please follow these guidelines:
 
----
-
 ## 🧹 Code Style
 - Use **Ruff** for linting and formatting.  
 - Keep code clean, simple, and well-documented.  
 
----
-
 ## 📝 Commits
 - Follow **Conventional Commits** (enforced via Commitizen).  
 - Keep commit messages clear and concise.  
-
----
 
 ## 🔒 Security
 - Run `make security-scan` before pushing to catch secrets, vulnerabilities, and code issues.  
 - Pre-commit hooks (Gitleaks, commit checks) must be installed with:  
   ```bash
   make hooks
-````
-
----
+  ```
 
 ## 📦 Dependencies
 
@@ -29,16 +21,10 @@ We welcome contributions to SKINDX! Please follow these guidelines:
 * Keep them organized by extras (`app`, `test`, etc.).
 * Update versions responsibly.
 
----
-
 ## 📝 Versioning & Changelog
 
 * Update the **version** in `pyproject.toml` when needed.
 * Reflect changes in **CHANGELOG.md**.
-
----
-
-## 🧪 Testing
 
 ## 🧪 Testing
 
@@ -47,8 +33,6 @@ We welcome contributions to SKINDX! Please follow these guidelines:
 * Focus tests on **business logic**, not Streamlit UI.  
 * Maintain at least **70% coverage** for the model and application logic.  
 * UI components (Streamlit) are intentionally excluded from coverage.  
-
----
 
 ## 📓 Notebooks
 

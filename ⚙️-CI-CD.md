@@ -58,7 +58,7 @@ This project also uses **pre-commit hooks** to catch issues early:
 make hooks
 ```
 
-## 🧪 Local CI Testing with `[act](https://github.com/nektos/act)`
+## 🧪 Local CI Testing with act
 
 To avoid wasting GitHub Actions runner time and hours, we recommend testing workflows **locally** with [`act`](https://github.com/nektos/act).
 

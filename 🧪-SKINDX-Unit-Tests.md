@@ -1,5 +1,3 @@
-# 🧪 SKINDX Unit Tests
-
 Simple unit tests for the core components of the SKINDX skin cancer detection application, focusing on business logic rather than UI components.
 
 ## 🩺 Medical AI Testing Considerations

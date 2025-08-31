@@ -59,12 +59,12 @@ make hooks
 ```
 
 ## 🧪 Local CI Testing with act
+To avoid wasting GitHub Actions runner time and hours, we recommend testing workflows locally with **act**.
 
-To avoid wasting GitHub Actions runner time and hours, we recommend testing workflows **locally** with [`act`](https://github.com/nektos/act).
-
-* `act` simulates GitHub Actions on your machine using Docker
-* Lets you run workflows like linting, tests, and security scans before pushing
-* Ensures your pipelines work exactly the same locally and remotely
+- act simulates GitHub Actions on your machine using Docker  
+- Lets you run workflows like linting, tests, and security scans before pushing  
+- Ensures your pipelines work exactly the same locally and remotely  
+- ✅ Commands are provided in **act.mk** for convenience  
 
 ### Prerequisites
 

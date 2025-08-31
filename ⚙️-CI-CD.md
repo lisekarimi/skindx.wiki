@@ -59,26 +59,20 @@ make hooks
 ```
 
 ## 🧪 Local CI Testing with act
+
+**Prerequisites**
+
+* Install [[Docker Desktop](https://www.docker.com/products/docker-desktop)](https://www.docker.com/products/docker-desktop)
+* Install [[act](https://github.com/nektos/act)](https://github.com/nektos/act) locally
+
 To avoid wasting GitHub Actions runner time and hours, we recommend testing workflows locally with **act**.
 
 - act simulates GitHub Actions on your machine using Docker  
 - Lets you run workflows like linting, tests, and security scans before pushing  
 - Ensures your pipelines work exactly the same locally and remotely  
-- ✅ Commands are provided in **act.mk** for convenience  
+- ✅ Commands are provided in `act.mk` for convenience  
 
-### Prerequisites
-
-* Install [[Docker Desktop](https://www.docker.com/products/docker-desktop)](https://www.docker.com/products/docker-desktop)
-* Install [[act](https://github.com/nektos/act)](https://github.com/nektos/act) locally
-
-### Example
-
-Run the same CI pipeline locally:
-
-```bash
-act push
-```
-
+---
 
 ✅ Together, **CI/CD pipelines**, **pre-commit hooks**, and **local testing with `act`** ensure secure, consistent, and high-quality contributions.
 

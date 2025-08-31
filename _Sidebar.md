@@ -7,4 +7,5 @@
 - [🧪 Testing Strategy](Unit-Tests)
 - [📊 Training Pipeline](Training-Pipeline)
 - [📦 Model Management](Model-Management)
+- [📡 Services](Services)
 - [🤝 Contributing](Contributing)

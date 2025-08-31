@@ -37,7 +37,7 @@ This runs:
 
 ## 🔄 CI/CD Pipeline
 
-![CI/CD Pipeline](https://github.com/lisekarimi/skindx/blob/main/assets/static/fullpage.png?raw=true)
+![CI/CD Pipeline](https://github.com/lisekarimi/skindx/blob/main/assets/static/cicd.png?raw=true)
 
 This diagram shows the **automated pipeline for testing, security, and deployment** of SKINDX using GitHub Actions.  
 

@@ -12,10 +12,12 @@ This project is an **AI-powered web app** that classifies skin lesions into 7 ca
 
 # 📖 **Contents**
 
-- 🏗️ [Architecture](./Architecture)  
-- 🐳 [Setup & Deployment](./Setup-and-Deployment)  
-- ⚙️ [CI/CD](./CI-CD)  
-- 🧪 [Testing Strategy](./Testing-Strategy)  
-- 📊 [Training Pipeline](./Training-Pipeline)  
-- 📦 [Model Management](./Model-Management)  
-- 🤝 [Contributing](./Contributing)  
+- [🏠 Home](Home)
+- [🏗️ Architecture](Architecture)
+- [🐳 Setup & Deployment](Setup-Deployment)
+- [⚙️ CI CD](CI-CD)
+- [🧪 Testing Strategy](Unit-Tests)
+- [📊 Training-Pipeline](Training-Pipeline)
+- [📦 Model Management](Model-Management)
+- [📡 Services](Services)
+- [🤝 Contributing](Contributing)

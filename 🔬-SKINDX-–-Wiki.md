@@ -1,5 +1,3 @@
-# 🔬 SKINDX – Wiki
-
 Welcome to the **SKINDX Wiki**. 
  
 This project is an **AI-powered web app** that classifies skin lesions into 7 categories using a fine-tuned ResNet-50 trained on the HAM10000 dataset.  

@@ -8,3 +8,7 @@
 ```bash
 docker compose up --build
 ```
+Or with Makefile:
+```bash
+make up
+```

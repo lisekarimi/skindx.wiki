@@ -56,7 +56,7 @@ GIT_USERNAME=your_git_username
 GIT_USER_EMAIL=your_git_email
 ````
 
-### Run Deployment Workflow Locally
+### Local Deployment Test
 Use the predefined command from **act.mk**:
 
 ```bash

@@ -8,8 +8,9 @@ This project is an **AI-powered web app** that classifies skin lesions into 7 ca
 
 [Try the Live Demo](https://huggingface.co/spaces/lisekarimi/skindx-demo)
 
+---
 
-## 📖 Contents
+📖 **Contents**
 
 - 🏗️ [Architecture](./Architecture)  
 - 🐳 [Setup & Deployment](./Setup-and-Deployment)  

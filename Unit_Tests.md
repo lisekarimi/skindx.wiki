@@ -6,23 +6,23 @@ Medical AI validation (model accuracy, false positives/negatives, clinical valid
 
 ## 🎯 Current Scope
 
-This focused approach tests the critical ML inference pipeline while avoiding the complexity of testing UI components. The 32% coverage reflects intentional focus on core business logic rather than comprehensive application testing.
+This focused approach tests the critical ML inference pipeline while avoiding the complexity of testing UI components. The 51% coverage reflects intentional focus on core business logic rather than comprehensive application testing.
 
 
 ## 📊 Test Coverage
 
 ```
 Name                  Stmts   Miss  Cover
------------------------------------------
-src\__init__.py           0      0   100%
-src\constants.py          7      7     0%
-src\model_loader.py      46      7    85%
-src\ui\__init__.py        0      0   100%
-src\ui\app.py            80     80     0%
-src\ui\utils.py          89     63    29%
-src\utils.py              8      0   100%
------------------------------------------
-TOTAL                   230    157    32%
+---------------------------------------------------
+src/__init__.py           0      0   100%
+src/constants.py         11      0   100%
+src/model_loader.py     115      9    92%
+src/ui/__init__.py        0      0   100%
+src/ui/app.py            79     79     0%
+src/ui/ui_utils.py       79     55    30%
+src/utils.py              6      0   100%
+---------------------------------------------------
+TOTAL                   290    143    51%
 ```
 
 ## ✅ What We Test
